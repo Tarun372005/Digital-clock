@@ -1,0 +1,86 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('clock-img.jpg');
+    background-size: 100vw 100vh;
+}
+.container{
+    background-color: rgba(255, 255, 255, 0.231);
+    width: 40vw;
+    height: 70vh;
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(3px);
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgb(10,3,52);
+}
+.clock{
+    height: 100%;
+    color: rgb(12, 18, 192,0.304);
+    -webkit-text-stroke: 1px rgb(194, 192, 195);
+    text-shadow: 1px 1px 50px rgb(4, 15, 81),3px 3px 3px black;
+}
+.clock1{
+    width: 55%;
+    
+}
+.clock2{
+    width: 45%;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+#hrs{
+    height: 40%;
+    text-align: center;
+    font-size: 150px;
+}
+#colon{
+    height: 20%;
+    text-align: center;
+    font-size: 100px;
+    transform: translateY(-25px);
+}
+#mins{
+    height: 40%;
+    text-align: center;
+    font-size: 150px;
+    color: rgb(123, 12, 192,0.416);
+}
+#mon{
+    margin-left: 5px;
+}
+.date{
+    height: 10%;
+    font-size: 40px;
+    color: rgb(127, 6, 59,0.412);
+}
+#year{
+    height: 20%;
+     font-size: 60px;
+}
+#day{
+    height: 20%;
+     font-size: 50px;
+     margin-top: -20px;
+     color: rgb(46, 122, 114,0.375);
+}
+#am-pm{
+    height: 20%;
+     font-size: 80px;
+     padding-top: 30px;
+}
+#sec{
+    height: 30%;
+     font-size: 80px;
+     margin-top: 0px;
+     color: rgb(192, 12, 18,0.31);
+}
+
